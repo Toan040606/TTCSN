@@ -10,7 +10,7 @@ export default function Layout() {
     <header className="header">
       <div className="container nav-wrap">
         <Link className="brand" to="/">
-          <span className="brand-mark">BM</span><span><b>BẠCH MAI</b><small>Chăm sóc bằng trái tim</small></span>
+          <img className="brand-logo" src="/images/logo.png" alt="Logo Bệnh viện Bạch Mai" /><span><b>BẠCH MAI</b><small>Chăm sóc bằng trái tim</small></span>
         </Link>
         <nav className={open ? 'nav open' : 'nav'}>
           {nav.map(item => <NavLink key={item.to} to={item.to} onClick={()=>setOpen(false)}>{item.label}</NavLink>)}
@@ -23,7 +23,7 @@ export default function Layout() {
     <main><Outlet /></main>
     <footer>
       <div className="container footer-grid">
-        <div><div className="brand footer-brand"><span className="brand-mark">BM</span><span><b>BỆNH VIỆN BẠCH MAI</b><small>Uy tín — Chất lượng — Tận tâm</small></span></div><p>Hệ thống hỗ trợ đặt lịch khám trực tuyến liên cơ sở, giúp người bệnh chủ động thời gian và giảm chờ đợi.</p></div>
+        <div><div className="brand footer-brand"><img className="brand-logo" src="/images/logo.png" alt="Logo Bệnh viện Bạch Mai" /><span><b>BỆNH VIỆN BẠCH MAI</b><small>Uy tín — Chất lượng — Tận tâm</small></span></div><p>Hệ thống hỗ trợ đặt lịch khám trực tuyến liên cơ sở, giúp người bệnh chủ động thời gian và giảm chờ đợi.</p></div>
         <div><h4>Dịch vụ nhanh</h4><Link to="/dat-lich">Đặt lịch khám</Link><Link to="/tra-cuu">Tra cứu lịch hẹn</Link><Link to="/dang-nhap">Cổng cán bộ</Link></div>
         <div><h4>Liên hệ</h4><p>78 Giải Phóng, Đống Đa, Hà Nội</p><p>Hotline: 1900 888 866</p><p>Email: cskh@bachmai.gov.vn</p></div>
       </div>

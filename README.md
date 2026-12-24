@@ -165,7 +165,6 @@ Các nhóm API chính:
 
 ## Cấu hình bảo mật và thông báo
 
-- `H2_CONSOLE_ENABLED=false`: H2 Console bị tắt mặc định; chỉ bật tạm thời khi phát triển nội bộ.
 - `EXPOSE_DEV_OTP=false`: không trả OTP về frontend. Đặt `true` duy nhất cho demo local.
 - `JWT_SECRET`: bắt buộc thay bằng chuỗi ngẫu nhiên dài khi triển khai thật.
 - Job nhắc lịch chạy lúc 08:00 hằng ngày; có thể đổi qua `APP_REMINDER_CRON`/thuộc tính `app.reminder-cron`.
@@ -175,6 +174,5 @@ Các nhóm API chính:
 
 - `frontend/`: mã nguồn ReactJS.
 - `backend/`: mã nguồn Spring Boot.
-- `PLAN.md`: kế hoạch và kiến trúc triển khai.
-- `PROGRESS.md`: nhật ký tiến độ được cập nhật sau mỗi phần hoàn thành.
-- `BTL_Nhom14_20261IT6040004.md`: tài liệu yêu cầu gốc.
+- `docs/BAO_CAO_BTL.md`: tài liệu ôn báo cáo, luồng demo và câu hỏi thường gặp.
+- `frontend/public/images/`: logo và ảnh dùng trên website.

@@ -49,7 +49,7 @@ export default function Home() {
 
     <section className="section container"><div className="facility-feature">
       <div><span className="eyebrow">Hai cơ sở — Một chất lượng</span><h2>Chọn địa điểm thuận tiện nhất</h2><p>Hệ thống lịch khám liên cơ sở giúp phân luồng thông minh và rút ngắn thời gian chờ.</p><div className="facility-list"><div><Building2/><span><b>Cơ sở 1 — Hà Nội</b><small>78 Giải Phóng, Đống Đa, Hà Nội</small></span></div><div><MapPin/><span><b>Cơ sở 2 — Hà Nam</b><small>Phường Liêm Tuyền, TP. Phủ Lý, Hà Nam</small></span></div></div><Link className="btn btn-primary" to="/dat-lich">Chọn cơ sở và đặt lịch <ArrowRight size={17}/></Link></div>
-      <div className="facility-art"><div className="building-shape"><span>+</span><b>BẠCH MAI</b></div><div className="art-badge"><Award/><span><b>Bệnh viện hạng đặc biệt</b><small>Tuyến cuối quốc gia</small></span></div></div>
+      <div className="facility-art"><img className="facility-photo" src="/images/anhbachmai.webp" alt="Bệnh viện Bạch Mai"/><div className="art-badge"><Award/><span><b>Bệnh viện hạng đặc biệt</b><small>Tuyến cuối quốc gia</small></span></div></div>
     </div></section>
   </>
 }
